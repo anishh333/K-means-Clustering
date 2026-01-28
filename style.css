@@ -1,0 +1,70 @@
+/* -------- Global Background -------- */
+body, .stApp {
+    background-color: #0e1117;
+    color: #e6e6e6;
+}
+
+/* -------- Title & Subtitle -------- */
+.title {
+    font-size: 36px;
+    font-weight: 700;
+    color: #00ff9c;
+}
+
+.subtitle {
+    font-size: 18px;
+    color: #b0b0b0;
+    margin-bottom: 30px;
+}
+
+/* -------- Sidebar -------- */
+section[data-testid="stSidebar"] {
+    background-color: #161b22;
+    border-right: 1px solid #2a2f36;
+}
+
+section[data-testid="stSidebar"] * {
+    color: #e6e6e6;
+}
+
+/* -------- Buttons -------- */
+.stButton > button {
+    background-color: #00ff9c;
+    color: #000000;
+    font-weight: 700;
+    border-radius: 6px;
+    border: none;
+    padding: 0.5em 1em;
+}
+
+.stButton > button:hover {
+    background-color: #00cc7a;
+    color: #000000;
+}
+
+/* -------- DataFrame -------- */
+[data-testid="stDataFrame"] {
+    background-color: #161b22;
+    color: #e6e6e6;
+}
+
+/* -------- Insight Box -------- */
+.insight-box {
+    background-color: #161b22;
+    padding: 15px;
+    border-left: 6px solid #00ff9c;
+    font-size: 16px;
+    margin-top: 25px;
+    border-radius: 5px;
+    color: #e6e6e6;
+}
+
+/* -------- Subheaders -------- */
+h2, h3 {
+    color: #00ff9c;
+}
+
+/* -------- Matplotlib Background -------- */
+svg {
+    background-color: transparent !important;
+}
